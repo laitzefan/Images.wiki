@@ -14,3 +14,8 @@ rArticle_4995_15765025410989339](https://github.com/user-attachments/assets/c71d
 ![istockphoto-478344854-612x612](https://github.com/user-attachments/assets/3ed04d3f-4e52-441d-8e02-1689d6cd6d4a)
 ![macro-photography-of-processor-pins-40848-2048x1365](https://github.com/user-attachments/assets/09dffd4b-f2eb-4ce9-b723-4c3bda2be399)
 ![mali_mercurypoisoning_01](https://github.com/user-attachments/assets/30e162ed-94a4-4ada-883b-48fd0bbc4c98)
+![openart-image_o9VhwOrz_1741789458114_raw](https://github.com/user-attachments/assets/92264e8e-45c3-47d8-98f9-167567b68a3b)
+![openart-image_cstAAq4P_1741789030060_raw](https://github.com/user-attachments/assets/87723bd7-6a13-432b-9dfe-6f1aca5bafca)
+
+
+
